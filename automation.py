@@ -2,8 +2,8 @@ import time
 import subprocess
 import sys
 
-INTERVAL = 20
-SCRIPT_PATH = "/Users/gyanshsaini/SKILLS/Project/Pandas Projects/Employee Cleaning Dataset/src/main.py"
+INTERVAL = 5  # Interval in seconds
+SCRIPT_PATH = "./src/main.py"
 
 while True:
     try:
