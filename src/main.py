@@ -1,7 +1,7 @@
-import pandas as pd
+import pandas as pd 
 
-PATH = "/Users/gyanshsaini/SKILLS/Project/Pandas Projects/Employee Cleaning Dataset/data/data.csv"
-OUTPUT_PATH = "/Users/gyanshsaini/SKILLS/Project/Pandas Projects/Employee Cleaning Dataset/cleaned_employees.csv"
+PATH = "./data/data.csv"
+OUTPUT_PATH = "./cleaned_employees.csv"
 
 df = pd.read_csv(PATH)
 df = df.drop_duplicates()
